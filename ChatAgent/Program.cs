@@ -1,3 +1,5 @@
+using ChatAgent.WebApplicationHelpers;
+
 namespace ChatAgent;
 
 public class Program
@@ -6,8 +8,7 @@ public class Program
     {
         var builder = WebApplication.CreateBuilder(args);
 
-        // Add services to the container.
-        builder.Services.AddControllersWithViews();
+        builder.Services.AddWebAppServices(builder.Configuration);
 
         var app = builder.Build();
 
